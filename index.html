@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noble Smart Academy - Admission Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="logo">NSA</div>
+      <div>
+        <h1>Noble Smart Academy</h1>
+        <p>Student Admission Form</p>
+      </div>
+    </header>
+
+    <form id="admissionForm">
+      <section class="card">
+        <h2>Student Information</h2>
+        <div class="grid">
+          <label>Full Name *
+            <input type="text" id="fullName" required placeholder="Enter student's full name">
+          </label>
+          <label>Father / Guardian Name *
+            <input type="text" id="fatherName" required placeholder="Enter father/guardian name">
+          </label>
+          <label>Date of Birth *
+            <input type="date" id="dob" required>
+          </label>
+          <label>Gender *
+            <select id="gender" required>
+              <option value="">Select gender</option>
+              <option>Male</option><option>Female</option><option>Other</option>
+            </select>
+          </label>
+          <label>Class Applying For *
+            <select id="className" required>
+              <option value="">Select class</option>
+              <option>Playgroup</option><option>Nursery</option><option>Prep</option>
+              <option>1st</option><option>2nd</option><option>3rd</option>
+              <option>4th</option><option>5th</option><option>6th</option>
+              <option>7th</option><option>8th</option><option>9th</option>
+              <option>10th</option><option>1st Year</option><option>2nd Year</option>
+            </select>
+          </label>
+          <label>Previous School
+            <input type="text" id="previousSchool" placeholder="Previous school name">
+          </label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Parent / Guardian Details</h2>
+        <div class="grid">
+          <label>Mobile Number *
+            <input type="tel" id="phone" required placeholder="03XX-XXXXXXX">
+          </label>
+          <label>Email
+            <input type="email" id="email" placeholder="example@email.com">
+          </label>
+          <label>CNIC / B-Form Number
+            <input type="text" id="cnic" placeholder="XXXXX-XXXXXXX-X">
+          </label>
+          <label>Occupation
+            <input type="text" id="occupation" placeholder="Parent/guardian occupation">
+          </label>
+        </div>
+        <label>Home Address *
+          <textarea id="address" required rows="3" placeholder="Enter complete address"></textarea>
+        </label>
+      </section>
+
+      <section class="card">
+        <h2>Additional Information</h2>
+        <div class="grid">
+          <label>Emergency Contact
+            <input type="tel" id="emergency" placeholder="03XX-XXXXXXX">
+          </label>
+          <label>How did you hear about us?
+            <select id="source">
+              <option value="">Select</option>
+              <option>Friend / Family</option><option>Facebook</option>
+              <option>YouTube</option><option>Google</option><option>Other</option>
+            </select>
+          </label>
+        </div>
+        <label class="check">
+          <input type="checkbox" id="agree" required>
+          I confirm that the information provided is correct and complete. *
+        </label>
+      </section>
+
+      <div class="actions">
+        <button type="submit" class="primary">Submit & Download</button>
+        <button type="button" id="downloadBtn" class="secondary">Download Form Data</button>
+        <button type="button" id="printBtn" class="secondary">Print</button>
+        <button type="reset" class="danger">Clear</button>
+      </div>
+      <p id="status" class="status"></p>
+    </form>
+
+    <footer>© 2026 Noble Smart Academy • Admission Office</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
